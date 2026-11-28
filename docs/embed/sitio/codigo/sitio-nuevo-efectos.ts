@@ -42,6 +42,26 @@ export function activarEfectos(root: HTMLElement): () => void {
     limpiar.push(() => b.removeEventListener("click", f));
   });
 
+  // Programas de la portada: filtro por tipo de negocio.
+  root.querySelectorAll<HTMLElement>(".prog-vivo").forEach((sec) => {
+    const botones = Array.from(sec.querySelectorAll<HTMLButtonElement>("[data-filtro]"));
+    const cartas = Array.from(sec.querySelectorAll<HTMLElement>(".pv"));
+    botones.forEach((b) => {
+      const f = () => {
+        botones.forEach((x) => x.classList.toggle("activo", x === b));
+        let n = 0;
+        cartas.forEach((c) => {
+          const ve = b.dataset.filtro === "todos" || c.dataset.grupo === b.dataset.filtro;
+          c.classList.toggle("fuera", !ve);
+          c.classList.remove("entra");
+          if (ve) { void c.offsetWidth; c.style.animationDelay = `${n++ * 45}ms`; c.classList.add("entra"); }
+        });
+      };
+      b.addEventListener("click", f);
+      limpiar.push(() => b.removeEventListener("click", f));
+    });
+  });
+
   const fin = () => { tiempos.forEach((t) => clearTimeout(t)); limpiar.forEach((f) => f()); };
   if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return fin;
 
@@ -92,7 +112,21 @@ export function activarEfectos(root: HTMLElement): () => void {
       if (el.classList.contains("chat-vivo")) chat(el);
     }
   }, { rootMargin: "0px 0px -8% 0px" });
-  const sel = ".cab-sec, .carta, .tesela, .dato, .opinion, .semana, .proc, .tarjeta, .calc, .persona, .faq, .oscuro, .video";
+  // Programas: las tarjetas se inclinan siguiendo el ratón.
+  if (matchMedia("(pointer: fine)").matches) {
+    root.querySelectorAll<HTMLElement>(".pv").forEach((c) => {
+      const mover = (ev: PointerEvent) => {
+        const r = c.getBoundingClientRect();
+        c.style.setProperty("--ry", `${((ev.clientX - r.left) / r.width - 0.5) * 10}deg`);
+        c.style.setProperty("--rx", `${-((ev.clientY - r.top) / r.height - 0.5) * 10}deg`);
+      };
+      const salir = () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); };
+      c.addEventListener("pointermove", mover);
+      c.addEventListener("pointerleave", salir);
+      limpiar.push(() => { c.removeEventListener("pointermove", mover); c.removeEventListener("pointerleave", salir); });
+    });
+  }
+  const sel = ".pv, .cab-sec, .carta, .tesela, .dato, .opinion, .semana, .proc, .tarjeta, .calc, .persona, .faq, .oscuro, .video";
   root.querySelectorAll<HTMLElement>(sel).forEach((el) => {
     el.classList.add("anim");
     const hermanos = el.parentElement ? Array.from(el.parentElement.children).indexOf(el) : 0;
