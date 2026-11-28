@@ -52,15 +52,15 @@ export function ventasRouter(): Router {
       const p = PRODUCTOS[producto];
       const empresa = limpio(b.empresa, 150), nif = limpio(b.nif, 20).toUpperCase().replace(/[\s.-]/g, ""), direccion = limpio(b.direccion, 250);
       const email = limpio(b.email, 200).toLowerCase(), telefono = limpio(b.telefono, 30);
-      if (!p) return res.status(400).json({ error: "Programa no válido." });
-      if (limpio(b.web, 100)) return res.json({ ok: true, referencia: "SSY-OK" }); // trampa para bots
+      if (!p) { res.status(400).json({ error: "Programa no válido." }); return; }
+      if (limpio(b.web, 100)) { res.json({ ok: true, referencia: "SSY-OK" }); return; } // trampa para bots
       if (empresa.length < 2 || nif.length < 5 || direccion.length < 5 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-        return res.status(400).json({ error: "Revisa los datos: empresa, NIF, dirección y email son obligatorios." });
+        { res.status(400).json({ error: "Revisa los datos: empresa, NIF, dirección y email son obligatorios." }); return; }
       }
-      if (b.acepto !== true) return res.status(400).json({ error: "Acepta las condiciones para continuar." });
+      if (b.acepto !== true) { res.status(400).json({ error: "Acepta las condiciones para continuar." }); return; }
       await tabla();
       const recientes = await pool.query("SELECT COUNT(*)::int AS n FROM ventas_transferencia WHERE email = $1 AND creado > now() - interval '1 day'", [email]);
-      if (recientes.rows[0].n >= 5) return res.status(429).json({ error: "Ya has hecho varios pedidos hoy. Escríbenos a hola@saasophy.online." });
+      if (recientes.rows[0].n >= 5) { res.status(429).json({ error: "Ya has hecho varios pedidos hoy. Escríbenos a hola@saasophy.online." }); return; }
       const referencia = `SSY-${producto.slice(0, 4).toUpperCase()}-${randomBytes(3).toString("hex").toUpperCase()}`;
       const base = p.base, iva = r2(base * IVA / 100), total = r2(base + iva);
       await pool.query(
@@ -81,28 +81,28 @@ export function ventasRouter(): Router {
       const ref = limpio(req.query.r, 40), clave = limpio(req.query.k, 80);
       const q = await pool.query("SELECT * FROM ventas_transferencia WHERE referencia = $1", [ref]);
       const v = q.rows[0];
-      if (!v || clave.length < 20 || v.clave_confirmar !== clave) return pagina("<h2>Enlace no válido</h2>");
+      if (!v || clave.length < 20 || v.clave_confirmar !== clave) { pagina("<h2>Enlace no válido</h2>"); return; }
       if (v.estado === "nueva" || v.estado === "proforma") {
         await pool.query("UPDATE ventas_transferencia SET estado = 'pagada', actualizado = now() WHERE referencia = $1", [ref]);
-        return pagina(`<h2>✅ Cobro confirmado</h2><p>Pedido <b>${ref}</b> · ${v.empresa} · ${v.total} €.</p><p>En unos minutos tu Mac emite la licencia y se la envía al cliente con el enlace de descarga. Te llegará un aviso cuando salga.</p>`);
+        { pagina(`<h2>✅ Cobro confirmado</h2><p>Pedido <b>${ref}</b> · ${v.empresa} · ${v.total} €.</p><p>En unos minutos tu Mac emite la licencia y se la envía al cliente con el enlace de descarga. Te llegará un aviso cuando salga.</p>`); return; }
       }
-      return pagina(`<h2>Pedido ${ref}</h2><p>Estado: <b>${v.estado}</b>. No hace falta hacer nada más.</p>`);
+      { pagina(`<h2>Pedido ${ref}</h2><p>Estado: <b>${v.estado}</b>. No hace falta hacer nada más.</p>`); return; }
     } catch {
-      return pagina("<h2>No se ha podido confirmar ahora</h2><p>Vuelve a abrir el enlace en un momento.</p>");
+      { pagina("<h2>No se ha podido confirmar ahora</h2><p>Vuelve a abrir el enlace en un momento.</p>"); return; }
     }
   });
 
   // Servicio de ventas del Mac: lista de pedidos por atender y cambio de estado.
   r.get("/api/compras-servicio", async (req, res) => {
-    if (!esServicio(req)) return res.status(401).json({ error: "no" });
+    if (!esServicio(req)) { res.status(401).json({ error: "no" }); return; }
     await tabla();
     const q = await pool.query("SELECT * FROM ventas_transferencia WHERE estado IN ('nueva','pagada') ORDER BY creado LIMIT 50");
     res.json({ pedidos: q.rows });
   });
   r.post("/api/compras-servicio/estado", json, async (req, res) => {
-    if (!esServicio(req)) return res.status(401).json({ error: "no" });
+    if (!esServicio(req)) { res.status(401).json({ error: "no" }); return; }
     const ref = limpio(req.body?.referencia, 40), estado = limpio(req.body?.estado, 20);
-    if (!["proforma", "entregada", "anulada"].includes(estado)) return res.status(400).json({ error: "estado" });
+    if (!["proforma", "entregada", "anulada"].includes(estado)) { res.status(400).json({ error: "estado" }); return; }
     await tabla();
     await pool.query("UPDATE ventas_transferencia SET estado = $2, actualizado = now() WHERE referencia = $1", [ref, estado]);
     res.json({ ok: true });

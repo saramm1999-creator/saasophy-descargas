@@ -39,13 +39,13 @@ export function checkinRouter(): Router {
     try {
       const buzon = String(req.params.buzon);
       const datos = typeof req.body === "string" ? req.body : "";
-      if (!TOKEN.test(buzon)) return res.status(400).json({ error: "Enlace no válido." });
+      if (!TOKEN.test(buzon)) { res.status(400).json({ error: "Enlace no válido." }); return; }
       let sobre: { v?: number; e?: string; i?: string; c?: string };
-      try { sobre = JSON.parse(datos); } catch { return res.status(400).json({ error: "Datos no válidos." }); }
-      if (sobre.v !== 1 || !sobre.e || !sobre.i || !sobre.c) return res.status(400).json({ error: "Datos no válidos." });
+      try { sobre = JSON.parse(datos); } catch { { res.status(400).json({ error: "Datos no válidos." }); return; } }
+      if (sobre.v !== 1 || !sobre.e || !sobre.i || !sobre.c) { res.status(400).json({ error: "Datos no válidos." }); return; }
       await tabla();
       const n = await pool.query("SELECT COUNT(*)::int AS n FROM checkin_buzon WHERE buzon = $1", [buzon]);
-      if (n.rows[0].n >= MAX_POR_BUZON) return res.status(429).json({ error: "Ya se han enviado demasiadas fichas con este enlace." });
+      if (n.rows[0].n >= MAX_POR_BUZON) { res.status(429).json({ error: "Ya se han enviado demasiadas fichas con este enlace." }); return; }
       await pool.query("INSERT INTO checkin_buzon (id, buzon, datos) VALUES ($1, $2, $3)", [randomUUID(), buzon, datos]);
       res.json({ ok: true });
     } catch {
@@ -61,7 +61,7 @@ export function checkinRouter(): Router {
       await tabla();
       if (borrar.length && buzones.length) await pool.query("DELETE FROM checkin_buzon WHERE id = ANY($1) AND buzon = ANY($2)", [borrar, buzones]);
       await caducar();
-      if (!buzones.length) return res.json({ fichas: [] });
+      if (!buzones.length) { res.json({ fichas: [] }); return; }
       const q = await pool.query("SELECT id, buzon, datos, creado FROM checkin_buzon WHERE buzon = ANY($1) ORDER BY creado LIMIT 100", [buzones]);
       res.json({ fichas: q.rows });
     } catch {
