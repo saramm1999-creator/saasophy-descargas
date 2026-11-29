@@ -4,11 +4,16 @@
  * clave pública del programa del alojamiento (ECDH P-256 + HKDF-SHA256 + AES-256-GCM). Aquí solo se guarda el texto
  * cifrado: SaaSophy no puede leerlo. El programa del alojamiento lo recoge, lo descifra en su ordenador y pide borrarlo.
  * Lo que no se recoge se borra solo a los 30 días.
+ *
+ * El mismo buzón sirve a SaaSophy Reformas: https://saasophy.online/parte#<datos> es la página del encargado para enviar
+ * el parte de trabajo desde la obra (cifrado con la clave pública del programa de la empresa), y la lista de obras que
+ * ve el encargado viaja cifrada con una clave que solo tienen el programa y el enlace.
  */
 import express, { Router } from "express";
 import { randomUUID } from "node:crypto";
 import { pool } from "@workspace/db";
 import { CHECKIN_PAGINA } from "./checkin-pagina.generated";
+import { PARTE_PAGINA } from "./parte-pagina.generated";
 
 const TOKEN = /^[a-f0-9]{32}$/;
 const MAX_POR_BUZON = 20;
@@ -32,6 +37,11 @@ export function checkinRouter(): Router {
   // Página del huésped (todo el estado viaja en el fragmento #…, que nunca llega al servidor).
   r.get("/checkin", (_req, res) => {
     res.set("Cache-Control", "no-store").set("Referrer-Policy", "no-referrer").set("X-Robots-Tag", "noindex").type("html").send(CHECKIN_PAGINA);
+  });
+
+  // Página del encargado de obra de SaaSophy Reformas (partes de trabajo desde la obra).
+  r.get("/parte", (_req, res) => {
+    res.set("Cache-Control", "no-store").set("Referrer-Policy", "no-referrer").set("X-Robots-Tag", "noindex").type("html").send(PARTE_PAGINA);
   });
 
   // El huésped deja su ficha cifrada.
