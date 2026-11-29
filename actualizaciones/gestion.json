@@ -1,19 +1,19 @@
 {
-  "version": "1.0.6",
-  "notes": "Una sola prueba gratis por ordenador",
-  "pub_date": "2026-11-29T21:53:09Z",
+  "version": "1.0.7",
+  "notes": "Avisos de cobro automáticos a los clientes con facturas vencidas",
+  "pub_date": "2026-11-29T22:10:58Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhzR1o2Z2x1VmFpSm5oYUIzMTNGUEF4N0FsUVlhZFliZDI5NmJXWkRnYjhjRkZvbnVUNkhQRWFpTzB5MVAwejFmYWhCTGE4ZDRUUzdtbDhLYS9zMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnJ2OGxPSVcybHNzT1JXZlo2YmRaaTVhU0JSVTJHMmVSd3JWZit0dmdSY1l3NjBSTnl3Zm9TdjFhMEdVS1k1OWpUb21ZRHUzT3htRUpHZm90TE9GRkFBPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNMMW1OSE1tZ1RvRjR5akRsL05BY2lKbXdOU2dTSlhGdkhrUXpHMm9tK0MvSERNVSttSXVDYUhNSGg0ak9vekMramtKUWJ0L21TZnppNGtMcUVQd1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjU0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CjhMWTliR2NVSXBQQTU5Sy9KY083djRIdjUyYWdZbzFvOU9sWXA1UW9wWlF5ck4vUjBIZXBCM2pYcDVCWnYrVWRGK21rY0xZZG5iTlh1dmpCUzhxRER3PT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhzR1o2Z2x1VmFpSm5oYUIzMTNGUEF4N0FsUVlhZFliZDI5NmJXWkRnYjhjRkZvbnVUNkhQRWFpTzB5MVAwejFmYWhCTGE4ZDRUUzdtbDhLYS9zMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnJ2OGxPSVcybHNzT1JXZlo2YmRaaTVhU0JSVTJHMmVSd3JWZit0dmdSY1l3NjBSTnl3Zm9TdjFhMEdVS1k1OWpUb21ZRHUzT3htRUpHZm90TE9GRkFBPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNMMW1OSE1tZ1RvRjR5akRsL05BY2lKbXdOU2dTSlhGdkhrUXpHMm9tK0MvSERNVSttSXVDYUhNSGg0ak9vekMramtKUWJ0L21TZnppNGtMcUVQd1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjU0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CjhMWTliR2NVSXBQQTU5Sy9KY083djRIdjUyYWdZbzFvOU9sWXA1UW9wWlF5ck4vUjBIZXBCM2pYcDVCWnYrVWRGK21rY0xZZG5iTlh1dmpCUzhxRER3PT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajk5Q29SRVA1K0JzVTNMRXgxWTFHR2FQOXdkMldoNTAwL1NTUWQxRnhWUnhhQVhkRjE0MHhUK3BlSFJ3ZXdWbDhtMDh5QnJNUjZENlltZjhUTURyc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCm9OMCsvb05GRVVyOGFBaTd4cTdGRStsQStaZmtMTnZYTlNpMHRxK2FwS1FjSWFmeG5LakVOcllELzFXaUMxdWl1eWZSRjhtSW9pTExkcUpoUCt0UUNnPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9NQW9OZktSS2VKZExsdmVlMGlSYzhXR3RqeUppNTdibWs4VEoxZ0o1UTFGTVNvNUpKNnZkckdURW5oSkFWYzhwSWphRlJhSTkybnc3MHFPMS9tZmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjUzCWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCkJqQk5SNmlGeDRrS2hHcjZyRGVnaUovdjRXMTBCbEFINGJvMi9neUcxZHhKYzRiaTB2V28ycjNaM2FEZTd4WEVTS05KcjJ4RUQxTkI1RWp6YnBrWkRRPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Windows-actualizacion.exe"
     }
   }
 }
