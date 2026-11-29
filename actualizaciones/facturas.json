@@ -1,19 +1,19 @@
 {
-  "version": "1.0.4",
-  "notes": "Mejoras: nueva página de ayuda.",
-  "pub_date": "2026-11-26T12:07:03Z",
+  "version": "1.0.5",
+  "notes": "Prueba gratis de 14 días con todas las funciones, sin tarjeta.",
+  "pub_date": "2026-11-29T05:01:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajI4N0R3ekJBVGtaOWNaNUlac1ArU2FKMGdKYk5LNzJOYjVOYkhGcmJwdW9JQTJVaHVUQnlNR1NCa013WWhuVUFQZG4wQ2pIQUY0Q0M1WXh4NUh2RkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk0ODIwCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjQtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpvVzRXdndaK3dWWWtzZmVORkRncDlSSDE1eVk3V0FqY1daYXNvSHFFS0RTdnV5SEM4aXgrRmRzZGlOTXB4aWprR0taRjlZNlRlaDZCbkRlZ3pqeWRBdz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.4-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajBacWFsOGdSbS9pSElqbVRra0FMSkdLU2hJZnNDUGYrdGttRDZhTVN5WHY2NEJtOERUR0hGdWxnQXZZbVUvREdOSmp5cjNHVUdVQ0x1Rk9PZkhBR1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI4NDYxCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjUtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpKaUFGSjdHeVg4bXRSMys3bGR1RmNXeU1RZGp0Ynl5VmJFTVJxVDBKSmNSQ3lsdFZGL0RMMDZldjZOQzhSVitueHVUemJ4YzNUcUtmeTlnblpQdU1BZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.5-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajI4N0R3ekJBVGtaOWNaNUlac1ArU2FKMGdKYk5LNzJOYjVOYkhGcmJwdW9JQTJVaHVUQnlNR1NCa013WWhuVUFQZG4wQ2pIQUY0Q0M1WXh4NUh2RkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk0ODIwCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjQtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpvVzRXdndaK3dWWWtzZmVORkRncDlSSDE1eVk3V0FqY1daYXNvSHFFS0RTdnV5SEM4aXgrRmRzZGlOTXB4aWprR0taRjlZNlRlaDZCbkRlZ3pqeWRBdz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.4-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajBacWFsOGdSbS9pSElqbVRra0FMSkdLU2hJZnNDUGYrdGttRDZhTVN5WHY2NEJtOERUR0hGdWxnQXZZbVUvREdOSmp5cjNHVUdVQ0x1Rk9PZkhBR1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI4NDYxCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjUtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpKaUFGSjdHeVg4bXRSMys3bGR1RmNXeU1RZGp0Ynl5VmJFTVJxVDBKSmNSQ3lsdFZGL0RMMDZldjZOQzhSVitueHVUemJ4YzNUcUtmeTlnblpQdU1BZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.5-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai8vdkpEK1owWVNNZm9RNW9OeXhkZ0Ntd0Z3dmFqbGloQzg2YXVlRG9Cb2RYVzRNWXFaQXNVb2NSazVOQTJuWXpDWU5uMTNaOFhxSmxNanZhd0M5SFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk0ODIwCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjQtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQo5MkNOSExneVNMTTEyM09UTVV5elpaQ0ZPcFFxYWw0ME5IOGFYeUVnVUNqcFkvWU9VRWhpTXVDZ2ZXWkQ2NWFha1pTazVVdTRaU0tTNFBjY2VlUWNEQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.4-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNpZm01WmdGSkhEN3NHTm56enY2MkR6V2NNUWVJc2Nudmp2SjRXMVkzOVhVNkhqQUFsa3NPbTk5WWNMaTFUcDFEazh4ZDdzSmxyQmpyQ2huT0t0dHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTI4NDYwCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjUtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpnM1ExSSswMDF0SmNXYWREQkN5czBtVWIzRUM5SFhNaEkwQXhrRjRNYlRMYlBsbnZWVmVCUmpCYzkyL1N1L0MrNGRYNFRWbFVuWmVoaEtzTjBvdW9Ddz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.5-Windows-actualizacion.exe"
     }
   }
 }
