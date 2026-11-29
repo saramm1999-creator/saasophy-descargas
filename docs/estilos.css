@@ -19,6 +19,9 @@ nav a{margin-left:16px;text-decoration:none;color:var(--s);font-weight:600;font-
 .doc ol li,.doc ul li{margin-bottom:8px}.caja{background:var(--p);border:1px solid var(--b);border-radius:14px;padding:16px 18px;margin:16px 0}
 .aviso{border-left:4px solid #f59e0b}.ok{border-left:4px solid #16a34a}code{background:var(--b);padding:1px 6px;border-radius:6px}
 footer{border-top:1px solid var(--b);padding:26px 0;color:var(--tn);font-size:13px;text-align:center}
+.wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;border:2px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.wa:hover{transform:translateY(-2px)}.wa svg{flex:none}footer{padding-bottom:96px}
+@media (max-width:600px){.wa{padding:0 14px}.wa span{display:none}}
 
 .ic{flex:none;vertical-align:middle}.sellos .ic{color:#2563eb}.flota .ic{color:#16a34a;vertical-align:-2px}.tag .ic{vertical-align:-2px}
 .hero2{position:relative;overflow:hidden;padding:64px 0 40px;background:radial-gradient(1200px 500px at 10% -10%,#c7d2fe 0,transparent 60%),radial-gradient(900px 500px at 100% 0,#fbcfe8 0,transparent 55%),radial-gradient(800px 500px at 50% 120%,#bae6fd 0,transparent 60%)}

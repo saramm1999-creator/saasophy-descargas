@@ -39,6 +39,11 @@
 .ssy-tienda .aviso{border-left:4px solid #f59e0b}
 .ssy-tienda .ok{border-left:4px solid #16a34a}
 .ssy-tienda code{background:var(--b);padding:1px 6px;border-radius:6px}
+.ssy-tienda .wa{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 18px;border-radius:999px;background:#25D366;color:#fff;font-weight:800;text-decoration:none;border:2px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .15s}
+.ssy-tienda .wa:hover{transform:translateY(-2px)}
+.ssy-tienda .wa svg{flex:none}
+@media (max-width:600px){.ssy-tienda .wa{padding:0 14px}
+.ssy-tienda .wa span{display:none}}
 .ssy-tienda .ic{flex:none;vertical-align:middle}
 .ssy-tienda .sellos .ic{color:#2563eb}
 .ssy-tienda .flota .ic{color:#16a34a;vertical-align:-2px}
