@@ -1,19 +1,19 @@
 {
-  "version": "1.0.1",
-  "notes": "Compra de la licencia más sencilla desde el propio programa.",
-  "pub_date": "2026-11-28T15:21:39Z",
+  "version": "1.0.2",
+  "notes": "Licencia más segura: se puede desactivar a distancia, la fecha del ordenador no alarga la prueba y reinstalar no la reinicia",
+  "pub_date": "2026-11-29T21:35:52Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9OQlZKdVU1N052djZHNlppaE1janFrNHFQVllnZTdPVVNpNGNNUC9qd2ZWUGIxYkRqNTkxNWNxdkhEQnRHbzd6RVlzK2RteHEzVXlGT0EvYjFvWEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MjkzCWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMS1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6ClVjd2tEWC9hTnlJNlI5Ky90S2RRWDh5SUtzS2NFemJCYmN3c21XaUl6cVZmMXhnd2RWN3hudWNtZDF6YlhGWEJxZjJGcTVzZnJyRnRSOXdHd1B5L0NnPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.1-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOais4RU5YT3MvUVJBREhLTU0zY2RNZnVKeWtlem0yZk1yYmtkd2hNNEVPN1JabU1OaXBPVjlSNGcyRy92SURmY0t6TzU4dm1KdlBVUHV0WStHUzkyYVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MTQ4CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CmdOQ2VtYzljWGxZL3NJTHY5NVcvV2tGK25lQUZya3I2c2xpZm9qVUsyMjQySFBxSTFXNGhUS2dFNmhaamxLYkVwRVpsUkRBUG1FdTZ5bjYzWlhTTERRPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.2-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9OQlZKdVU1N052djZHNlppaE1janFrNHFQVllnZTdPVVNpNGNNUC9qd2ZWUGIxYkRqNTkxNWNxdkhEQnRHbzd6RVlzK2RteHEzVXlGT0EvYjFvWEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MjkzCWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMS1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6ClVjd2tEWC9hTnlJNlI5Ky90S2RRWDh5SUtzS2NFemJCYmN3c21XaUl6cVZmMXhnd2RWN3hudWNtZDF6YlhGWEJxZjJGcTVzZnJyRnRSOXdHd1B5L0NnPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.1-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOais4RU5YT3MvUVJBREhLTU0zY2RNZnVKeWtlem0yZk1yYmtkd2hNNEVPN1JabU1OaXBPVjlSNGcyRy92SURmY0t6TzU4dm1KdlBVUHV0WStHUzkyYVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MTQ4CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CmdOQ2VtYzljWGxZL3NJTHY5NVcvV2tGK25lQUZya3I2c2xpZm9qVUsyMjQySFBxSTFXNGhUS2dFNmhaamxLYkVwRVpsUkRBUG1FdTZ5bjYzWlhTTERRPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.2-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajlNT01razc4eXBSTVN6VW16NFEzeDJNdkdqeHFXSWcvRUpyUWlhK2czSDQ5R1ZaU2tMMDhzL091Y3k5UnF5OVdvY2lwcEFMZVQzT29EaHRNQXZFeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MjkxCWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMS1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCjkzSW05SFpQWitpRlJCbjc3YlhHWUdEL0tYZjVXU0VKS1RmZjJYSWVWZnREWEs2RjkxTTg1U3MxN2ZtRlQ0UWlXMG16K0JrTEg0NGR3clRHQ2lzbUJRPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.1-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajg2eWYrMTdFNjUyMDVnajZZWFpFVHZkOERuNWJnajRZTFZLQUhnelIrNzBDSGVGck5PL1VrRnRLM2pyK01odFV2TWtBdGl3M0dKMEJlUTR6WlVNRkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MTQ4CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMi1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCjRVWWZqNmdKYUdVcThZZkc5V0szU0ZiN3dib2Nua0RzYTNhZGdUM1MvZVhKVkhFQ2h4alczOUU5MjRPbitrUStKdTV0aUlQZHdGRmRucFdzdlJkN0N3PT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.2-Windows-actualizacion.exe"
     }
   }
 }
