@@ -1,19 +1,19 @@
 {
-  "version": "1.0.4",
-  "notes": "Mejoras de seguridad: copias cifradas con contraseña y restauración, bloqueo del PIN, prueba gratis y botón de soporte.",
-  "pub_date": "2026-11-26T12:32:54Z",
+  "version": "1.0.6",
+  "notes": "Licencia más segura: se comprueba con Polar cada pocos días y no se puede alargar cambiando la fecha",
+  "pub_date": "2026-11-29T16:00:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanhLOCtVTVJVWnhtRUFWRng3RS93YmJBdjQrTkpsOWVqTnFpRDJaMitnOGFEaHNROFc3Ny9BeDR2ZUk4NWdjdjZCbzhYQ2RieWdzZWp6YVM0cmEzWXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk2MzY5CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC40LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKUnJsL0Z0aEhRcE9GY2VxMjU2eVpBSDJreDBsOUpCeGs3R1EvYVBoVThnNFBSWWtyT21YVXhaNWhkSjhjVnJxQkpFQ0tzQVhFSE5pZURCWDlNZTJzRHc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.4-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhtbVRicElNNjNSaHN4ZXlNS0puSyt2ak1nOGdBRnZpL3FEWFJ3VnE3MnB0bnFkZkNuQ2g5Y1BjZkw4TWVUZ3VLd29aRFJxbnhnR1ZRNXVpK2xrWFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDIzCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC42LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKb3kwWkJrcHgrdmR2QkRLRjgydm52RUxnOWkrbEJxcnVodWR5eWxBN2dlWGI0eXRIUUdoNWRLTExWMThHU3JIc0J2TzhJZDNEMCtHRWpOVW4zeUtwQUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanhLOCtVTVJVWnhtRUFWRng3RS93YmJBdjQrTkpsOWVqTnFpRDJaMitnOGFEaHNROFc3Ny9BeDR2ZUk4NWdjdjZCbzhYQ2RieWdzZWp6YVM0cmEzWXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk2MzY5CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC40LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKUnJsL0Z0aEhRcE9GY2VxMjU2eVpBSDJreDBsOUpCeGs3R1EvYVBoVThnNFBSWWtyT21YVXhaNWhkSjhjVnJxQkpFQ0tzQVhFSE5pZURCWDlNZTJzRHc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.4-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhtbVRicElNNjNSaHN4ZXlNS0puSyt2ak1nOGdBRnZpL3FEWFJ3VnE3MnB0bnFkZkNuQ2g5Y1BjZkw4TWVUZ3VLd29aRFJxbnhnR1ZRNXVpK2xrWFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDIzCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC42LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKb3kwWkJrcHgrdmR2QkRLRjgydm52RUxnOWkrbEJxcnVodWR5eWxBN2dlWGI0eXRIUUdoNWRLTExWMThHU3JIc0J2TzhJZDNEMCtHRWpOVW4zeUtwQUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOandKNlNZeXJTS251SXg4TC8yVTVFdnN3dUwweWhhQTJtNUtFTVhDZDNZRXVrUUwrOGx1cSt1blFNYy9lVkpMbm5KbXhlSnlRbHFwSVhGM1Y1K0R2RFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njk2MzY5CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC40LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKSDFOZG9tZTJvdEhkRWhhY3N0M2llZ2hhY2lvL3FlZUZJelpTUGJaMUUyZmJwRmNwQ1Q5OFR4SkVpbmNDdndYazFtdDFxSkFJUkxjaDcxY09hNkg3Qnc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.4-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajBRdG53d2VCdzB1QnJ4dDlaTWtkbFNqRlNYUnUvV3A0cDJFVlJlQThOWDlySk5jT2JwQjhBcUtpY2tGNEtsYktMNGFDYW9QMzBOK1NDSE13eExoZ1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDIyCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC42LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKNC9UNytZL3RmR0ZIenRxRWIxMGkwTmpIa2VFYTEzUndJT2hueksyY3FQejA2YW9WdHJUNkdaRGZHYlY4VEdXaVdkT0NtY0FUMTQvOVV0N25Qb0dpQ2c9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.6-Windows-actualizacion.exe"
     }
   }
 }
