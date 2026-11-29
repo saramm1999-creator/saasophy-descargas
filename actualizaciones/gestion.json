@@ -1,19 +1,19 @@
 {
-  "version": "1.0.5",
-  "notes": "Licencia más segura: se comprueba con Polar cada pocos días y no se puede alargar cambiando la fecha",
-  "pub_date": "2026-11-29T16:00:48Z",
+  "version": "1.0.6",
+  "notes": "Una sola prueba gratis por ordenador",
+  "pub_date": "2026-11-29T21:53:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajRHbkFKMC8xU1lRcDhqMEhISHBzM3hxd2pSdlNLcUFtUXZoMElheGJvWS9NT1EwUW9CZUhhbDRsVWRtaHRlZmRUUWlxYi9sWlJwTU9VWEVITU15S2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDQ0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNS1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnNQNzYzR3N6TzQyaXZ1enI0dDh2WnBhaU1jVGhKQ01VQVhrVGFRa1BYaTdDTHE4SlM2Nk9yMVgrdGFqZzdRczZzVFZCK3pwam1kSk12d0dXQ3hjekNnPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.5-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhzR1o2Z2x1VmFpSm5oYUIzMTNGUEF4N0FsUVlhZFliZDI5NmJXWkRnYjhjRkZvbnVUNkhQRWFpTzB5MVAwejFmYWhCTGE4ZDRUUzdtbDhLYS9zMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnJ2OGxPSVcybHNzT1JXZlo2YmRaaTVhU0JSVTJHMmVSd3JWZit0dmdSY1l3NjBSTnl3Zm9TdjFhMEdVS1k1OWpUb21ZRHUzT3htRUpHZm90TE9GRkFBPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajRHbkFKMC8xU1lRcDhqMEhISHBzM3hxd2pSdlNLcUFtUXZoMElheGJvWS9NT1EwUW9CZUhhbDRsVWRtaHRlZmRUUWlxYi9sWlJwTU9VWEVITU15S2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDQ0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNS1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnNQNzYzR3N6TzQyaXZ1enI0dDh2WnBhaU1jVGhKQ01VQVhrVGFRa1BYaTdDTHE4SlM2Nk9yMVgrdGFqZzdRczZzVFZCK3pwam1kSk12d0dXQ3hjekNnPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.5-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhzR1o2Z2x1VmFpSm5oYUIzMTNGUEF4N0FsUVlhZFliZDI5NmJXWkRnYjhjRkZvbnVUNkhQRWFpTzB5MVAwejFmYWhCTGE4ZDRUUzdtbDhLYS9zMFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CnJ2OGxPSVcybHNzT1JXZlo2YmRaaTVhU0JSVTJHMmVSd3JWZit0dmdSY1l3NjBSTnl3Zm9TdjFhMEdVS1k1OWpUb21ZRHUzT3htRUpHZm90TE9GRkFBPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajVNcUZxNzBrbTVxblFnNHF5V2xWN1ZnczhicEx6Rk5tdzVzTEVPYi9oMkl2eUs2UENrZVZFZUtmRjdTdWozVXo1MDJxb1NObFVSTnRWeldLdWRPbXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDQ0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNS1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCmY2bGVTak9HNU9FMUp5VW1zV0NUcWYzTGpNZUw1UGJEMEdLVHlCMTMrMkpCZlFKam82ejNWaTlJTGVHUkROSVdtV0szbURzZm1KYUNwN2QyTHlrYkJ3PT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.5-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajk5Q29SRVA1K0JzVTNMRXgxWTFHR2FQOXdkMldoNTAwL1NTUWQxRnhWUnhhQVhkRjE0MHhUK3BlSFJ3ZXdWbDhtMDh5QnJNUjZENlltZjhUTURyc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5MTg1CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNi1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCm9OMCsvb05GRVVyOGFBaTd4cTdGRStsQStaZmtMTnZYTlNpMHRxK2FwS1FjSWFmeG5LakVOcllELzFXaUMxdWl1eWZSRjhtSW9pTExkcUpoUCt0UUNnPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.6-Windows-actualizacion.exe"
     }
   }
 }
