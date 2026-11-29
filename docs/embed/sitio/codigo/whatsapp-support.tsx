@@ -51,8 +51,8 @@ export function WhatsAppSupport() {
     </a>;
   }
   return <a href={whatsappPublicUrl(location)} target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp" title="WhatsApp"
-    className={`public-whatsapp-support ${base} bg-[#25D366] text-white focus-visible:ring-[#25D366]/40`}
-    style={{ backgroundColor: "#25D366", color: "#fff" }}>
+    className={`ssy-boton-whatsapp ${base} bg-[#15803d] text-white focus-visible:ring-[#15803d]/40`}
+    style={{ backgroundColor: "#15803d", color: "#fff" }}>
     <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d={ICONO_WHATSAPP} /></svg>
     <span className="hidden sm:inline">WhatsApp</span>
   </a>;
