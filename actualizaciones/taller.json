@@ -1,19 +1,19 @@
 {
-  "version": "1.0.7",
-  "notes": "La recepcionista también comprueba su licencia con Polar",
-  "pub_date": "2026-11-29T16:38:16Z",
+  "version": "1.0.9",
+  "notes": "Avisos automáticos por email: ITV y revisión, coche listo y facturas sin cobrar",
+  "pub_date": "2026-11-29T22:18:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajlONVJRYzZuS2dHVkZKT1FzRHhTa2VSbWF2Y0NXSGduY3hReW05OUJ3Ujg1ZHNRMjRaV200bThseTdzL2VLMHZkMXB3dHFtdnJmMERpdVZBeTVUU0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMjkxCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC43LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKNVpZOHljNFBLUy9jWE5SbkFTM1YvbHFvOVBwTG5abWQ1RWFTRWhtQWpnYVVCVFpZSE44ZmI1MlpyVDJTTFY2cHdaUGFaUm4vdlJyQkdpYmdDM0FRQXc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.7-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajc3Yzl6aDVlNE54bXdtS1hPSC8rRU5ZUTcyL0JCR2RNVThRU3ZKMzFJZmFrOVlVSVVZWVZsRVdBMmhMQXZ5SitZOHBxRGlKSW12VWwwU0ZGM0kwRGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjg3CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC45LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKb1FwakUvY0gxdUVvVy9zRU44VFRWdEFTYkFCQlZTWWdTeHNHWThSWUtBNmlPMHBwVUsrNkxWczJNaTNJVzJqN0huMGkraFkxMEhmTGZaN3JNeWxXQVE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.9-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajlONVJRYzZuS2dHVkZKT1FzRHhTa2VSbWF2Y0NXSGduY3hReW05OUJ3Ujg1ZHNRMjRaV200bThseTdzL2VLMHZkMXB3dHFtdnJmMERpdVZBeTVUU0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMjkxCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC43LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKNVpZOHljNFBLUy9jWE5SbkFTM1YvbHFvOVBwTG5abWQ1RWFTRWhtQWpnYVVCVFpZSE44ZmI1MlpyVDJTTFY2cHdaUGFaUm4vdlJyQkdpYmdDM0FRQXc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.7-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajc3Yzl6aDVlNE54bXdtS1hPSC8rRU5ZUTcyL0JCR2RNVThRU3ZKMzFJZmFrOVlVSVVZWVZsRVdBMmhMQXZ5SitZOHBxRGlKSW12VWwwU0ZGM0kwRGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjg3CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC45LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKb1FwakUvY0gxdUVvVy9zRU44VFRWdEFTYkFCQlZTWWdTeHNHWThSWUtBNmlPMHBwVUsrNkxWczJNaTNJVzJqN0huMGkraFkxMEhmTGZaN3JNeWxXQVE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.9-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOaitGYk1RS0VHRG5VM1NDcFpiOWg1cEhCVWZCTjlhK3JNMWFFY0JPVk5TWVJ6MWgzdjlGNkpEcUgrMEpkdTg3L0JkTG9qdGNkaUJQMUhacGRXRjYwR3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMjkxCWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC43LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKZU1DbW16cU5mNWtnQlVNZHp0Z3JRK3J1dnI4Wi9TR29CS28xR2ZIMDlicWNsaWl1czRqLzQvVERIWHR4TmM3QW4ycWdYUStiS0YzUmU3TXlsOXlBQ3c9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.7-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajRnWHZVcEoxZG8wNnVWV1MydU1NV1BHK2RxY2lGRG1EZThxekM2d3lUY2YvUDh2NWM0RGNGVnhOTTFnVlBDQmZBd21lbTBieUVieWtob0ZHcnNIeVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjg2CWZpbGU6U2FhU29waHktVGFsbGVyLTEuMC45LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKZWM1K0dvTlJ3ZXY5MU9XVkpoaTFlWG4zc0xieit3QTVmQUU5TytBamVUYTJLYnVKMmxyZU5QVnFxT0xHUjNFb0diT051Rk1pbXViZFh2dkxTL2FUREE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Taller-1.0.9-Windows-actualizacion.exe"
     }
   }
 }
