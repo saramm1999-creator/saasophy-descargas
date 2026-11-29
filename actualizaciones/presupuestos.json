@@ -1,19 +1,19 @@
 {
-  "version": "1.0.5",
-  "notes": "Licencia más segura: se comprueba con Polar cada pocos días y no se puede alargar cambiando la fecha",
-  "pub_date": "2026-11-29T16:01:26Z",
+  "version": "1.0.6",
+  "notes": "Si la prueba gratis ya se usó en este ordenador, el texto ya no la ofrece",
+  "pub_date": "2026-11-29T16:57:44Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajM4cFVzTHJiL3FJZW4vR2N3WFc4TDFxSW0yYUg5VVgzcEh5TnI4QjRYUm40UjY5emg0VEY3VDQ3aVFPT08vSTlISjdncXdOZU80WVpkaCtGd1pTbmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDgxCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC41LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKOGx2dkp2ZTJFYlRSUXBaQW9TK3lTK05Wend1SSt0Qm9GY21TT0hKbVJtVm5VYnhpc0JMMDcyWjd5TVcxVWhiU3E2d2VVUjRVeHowL3NRd01FdHVJQ0E9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.5-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajdHUFlRZE1lTzArQWlHeHZnZ1NKdDhJUjg4bDRvQ1c3MHRpWXk5TGNmaDBMUHFNak1NMmpta0dESzNvTGlOZnZFNFlJdmVHeTh1dEtFSmpnUk9oNlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDYwCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC42LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKU0JSUEJ5V2xpZmZXRlVaNkpMOEtBbFlBUVVhZHZnajBQZkJ4R3ZtbGJEK2wxK2NQZkpHaFlvTlh4Y1BMaDB6MkZFRUR5V0hzczlmcVpWVUdBRU1XRHc9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajM4cFVzTHJiL3FJZW4vR2N3WFc4TDFxSW0yYUg5VVgzcEh5TnI4QjRYUm40UjY5emg0VEY3VDQ3aVFPT08vSTlISjdncXdOZU80WVpkaCtGd1pTbmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDgxCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC41LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKOGx2dkp2ZTJFYlRSUXBaQW9TK3lTK05Wend1SSt0Qm9GY21TT0hKbVJtVm5VYnhpc0JMMDcyWjd5TVcxVWhiU3E2d2VVUjRVeHowL3NRd01FdHVJQ0E9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.5-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajdHUFlRZE1lTzArQWlHeHZnZ1NKdDhJUjg4bDRvQ1c3MHRpWXk5TGNmaDBMUHFNak1NMmpta0dESzNvTGlOZnZFNFlJdmVHeTh1dEtFSmpnUk9oNlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDYwCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC42LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKU0JSUEJ5V2xpZmZXRlVaNkpMOEtBbFlBUVVhZHZnajBQZkJ4R3ZtbGJEK2wxK2NQZkpHaFlvTlh4Y1BMaDB6MkZFRUR5V0hzczlmcVpWVUdBRU1XRHc9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.6-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajViNG5ZTFAvU0Mxd3dqS1FaOUZiVVQ0Ni9hWkNTMVF0VmZJSldMUmZncklkUGFoMlJJQzhRemF6OHFzWllkRHJIclVOeC8vdmc2ODR2YkI1Wjl2UGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDgwCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC41LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKekJBUHA2TEFDV1BzQkNGVys4SzdZSWYzYld5S0RKUVVFRlM1UUNxaTZ3MU5pY1luRTEzVk9LWS9YcHZUM0VpdnI2d3JNblRxMzREMDRnRVUxWVVyQ0E9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.5-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanhtS0xRbUtVSHBJelhjQlRtNTk4NnVRTkJPZ1VCVTVsYXhJbnhhdHBxbSsyUEdXeWR1MjBEeTFZcDFwb24rR2xuM1FOMmZ5SWhiUzNOaDNWZWhFaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDYwCWZpbGU6U2FhU29waHktUHJlc3VwdWVzdG9zLTEuMC42LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKK1duck5rZitvR1FhdldWS29kOVdJUU5sQTJnUU50NXcyQWVuSEx4M1lwQWlMelhrQ0xtSUNQTTkxU3pmSEErSlpoVytQeStad2VvMTFrWDJlTWtPQUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Presupuestos-1.0.6-Windows-actualizacion.exe"
     }
   }
 }
