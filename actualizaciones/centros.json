@@ -1,19 +1,19 @@
 {
-  "version": "1.0.10",
-  "notes": "Licencia más segura: se comprueba con Polar cada pocos días y no se puede alargar cambiando la fecha",
-  "pub_date": "2026-11-29T16:00:38Z",
+  "version": "1.0.11",
+  "notes": "La recepcionista también comprueba su licencia con Polar",
+  "pub_date": "2026-11-29T16:38:27Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai81UGZQbFJuMnprUFl4dDlrNWZ4TEZQV1ZYUVZQRE9iTWo1NEF0RUFYTkJrMG9nK1l0em1TemN4LzI4VWszU3N5WC9oKytKTlpkR3dqdHJGdFZvcGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDM0CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTAtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5nego3WCt5TndYbVhFN01uN3grbVlJZlVCYzNLQ1p5RHh0cmVsSkEybU9kWGZtMEZzVGRxb0s0RDNnby9VaU5CcEVWdlc3MEJCQkVNekFBcXdJbk1GUGFEQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.10-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajZTYXdSeUJaam1iZnh2ZnY3dnJiMmQ0eW1zSUwwK0ZodC9XOVpRdlE3Y3RRRDlGdldnWHBGR3ZTdklSVTkvTlgwcUdpelh2ZWJGNWExZmNQNkpiQkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMzAzCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTEtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpjekEvUkdNR1ZsRkZYci92aCt6S3o4MjNDb2tMMDRiREQyZDdkZWVjQ2xoSHdyR0ZYYmdSRkhMTzY5VlkxVC93WUpVcmE4cEdtN2lMTktMSDVQTGFBUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.11-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai81UGZQbFJuMnprUFl4dDlrNWZ4TEZQV1ZYUVZQRE9iTWo1NEF0RUFYTkJrMG9nK1l0em1TemN4LzI4VWszU3N5WC9oKytKTlpkR3dqdHJGdFZvcGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDM0CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTAtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5nego3WCt5TndYbVhFN01uN3grbVlJZlVCYzNLQ1p5RHh0cmVsSkEybU9kWGZtMEZzVGRxb0s0RDNnby9VaU5CcEVWdlc3MEJCQkVNekFBcXdJbk1GUGFEQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.10-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajZTYXdSeUJaam1iZnh2ZnY3dnJiMmQ0eW1zSUwwK0ZodC9XOVpRdlE3Y3RRRDlGdldnWHBGR3ZTdklSVTkvTlgwcUdpelh2ZWJGNWExZmNQNkpiQkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMzAzCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTEtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpjekEvUkdNR1ZsRkZYci92aCt6S3o4MjNDb2tMMDRiREQyZDdkZWVjQ2xoSHdyR0ZYYmdSRkhMTzY5VlkxVC93WUpVcmE4cEdtN2lMTktMSDVQTGFBUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.11-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajlObGJ4Q21PMTkwdmJ0bnVPVDVuTWhWVkduekZGUlhVbmVYQldxS2J0Y05uWW1aRXZZTExzbnF2V3BaTDloRFFkaFZTamUyemlEWTE4WkdFWU02R1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MDM0CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTAtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpmOGJpMlFPYnNad096WWVzV1lseW0xWEdiYXk4MzF2RDJBSmlOaElXVG93aGhxYjZrWExnaENJdDNkSkNubGFJbUxBeDRuZzJqcmdvQyttcEYvSTVEdz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.10-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajN6SmRvM1FKSHh4K0o0TE40a09IbFY4NG95Z2JMd0xIaXlqUFd2eUlkM3ZIVTNrUldxRHdaNldja1BHS21IdVBpZ0ZXL0toQ0N5a2Q4dU1SSncyOEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcwMzAzCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTEtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpvcitHT204ei9Mc3dyTGQ0eUlOdDhlZ245Mit1SDdkK0crVjBVOS93elBRdjJSVXd4U3VpZkJKWVdkdTFtTHhLUmdJQ1FjcnBJdy9mb3A2dXNrN2NDdz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.11-Windows-actualizacion.exe"
     }
   }
 }
