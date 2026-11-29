@@ -1,19 +1,19 @@
 {
-  "version": "1.0.3",
-  "notes": "Licencia más segura: se puede desactivar a distancia, la fecha del ordenador no alarga la prueba y reinstalar no la reinicia",
-  "pub_date": "2026-11-29T21:39:58Z",
+  "version": "1.0.4",
+  "notes": "Avisos de cobro automáticos y petición de reseña al huésped tras la salida",
+  "pub_date": "2026-11-29T22:06:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJEUENJNGQ3NUFjMWd6MmhHZDFTa2FvWHdGaGQ4eUNJQ3pBQWozL1pyenlqb1FjaTFVVlFLVGMzOW9UQ0FMbzQ4LzVUNlkrQlR2NnZWdHk5U0R2RkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MzkzCWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC4zLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKWHl5MldKZDN3VWtOT3RINnFGOUs3ditFZW1oUzRPWDFVRTR3R3UzcUdjSmpFeDVMbkdFK3luQ3pzUnYySEZhb01rQXNtT21GLzM0ZU9nV0FKWDNYRGc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.3-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNLcmN6QW1xRCs0K1NrZFI3b3hRc0RpVG13WDV2TjQ2MW5xMkdhL1RWbncwVkNlMHRwVEpWdkdnY3RKd2FKUS9sYW81clF2aXdSWHdOMjliNWY1QWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMDA5CWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC40LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKcGVZazdaT2dKNkpxRk9YWjVYTVJWZHZKUUtockZHQ2xZTGM0VG5wTEZtK1BNckVYOFU0QXNuQ29NY2pZZHArRVFsZExwc1lRZmYrZ3NLTEhsNm44QUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.4-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJEUENJNGQ3NUFjMWd6MmhHZDFTa2FvWHdGaGQ4eUNJQ3pBQWozL1pyenlqb1FjaTFVVlFLVGMzOW9UQ0FMbzQ4LzVUNlkrQlR2NnZWdHk5U0R2RkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MzkzCWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC4zLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKWHl5MldKZDN3VWtOT3RINnFGOUs3ditFZW1oUzRPWDFVRTR3R3UzcUdjSmpFeDVMbkdFK3luQ3pzUnYySEZhb01rQXNtT21GLzM0ZU9nV0FKWDNYRGc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.3-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNLcmN6QW1xRCs0K1NrZFI3b3hRc0RpVG13WDV2TjQ2MW5xMkdhL1RWbncwVkNlMHRwVEpWdkdnY3RKd2FKUS9sYW81clF2aXdSWHdOMjliNWY1QWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMDA5CWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC40LU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKcGVZazdaT2dKNkpxRk9YWjVYTVJWZHZKUUtockZHQ2xZTGM0VG5wTEZtK1BNckVYOFU0QXNuQ29NY2pZZHArRVFsZExwc1lRZmYrZ3NLTEhsNm44QUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.4-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajRveHdNRUNsTjEreWV3dUUvcng2UEtXY2dVNitTZ0wwdmJ1VU83VXJ5aHVDaE5CU1ZzbWhNWEJya2lKOXlzdmlDRzQvbDdLV1ZCWkVBcWdOMGg1RHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg4MzkzCWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC4zLVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKZS9WMjcwUEF0VjRUbU5vRjN1UHY4cW1OOUZKRXpLWGdWNHNYTGdNdFZhd2lYdFJKVWRwcmMxMTlpK2JnRUh3NmNwZjdXZDdrcmdWODNFV3pVTm93QlE9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.3-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOaiszbnRUQ2hBeTNUNWkxcnRkaTdqWm9qQnBRVnpoN1FTcjlnNnNyS0dlWGpZOHFyY0l6Q3NNK3h4MGRrRXY4dnNoaWlLeEtMSjdLYmRCUUxzdysya3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMDA4CWZpbGU6U2FhU29waHktQWxvamFtaWVudG9zLTEuMC40LVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKRURuUC9Yb09GTVk3SzVZTjVMRStiMExtY25iNnVvQmZLcFRYSzlRb0VrcWkxQ1ZvMnBHYmRpSGY2TVRPRmk0V2g5RlUyTWZKZzZKU1RKR3BsYXF0QUE9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Alojamientos-1.0.4-Windows-actualizacion.exe"
     }
   }
 }
