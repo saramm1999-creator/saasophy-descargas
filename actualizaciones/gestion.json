@@ -1,19 +1,19 @@
 {
-  "version": "1.0.7",
-  "notes": "Avisos de cobro automáticos a los clientes con facturas vencidas",
-  "pub_date": "2026-11-29T22:10:58Z",
+  "version": "1.0.8",
+  "notes": "Facturas de proveedores por email registradas solas, datos de ejemplo e importar clientes desde Excel",
+  "pub_date": "2026-11-30T01:18:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNMMW1OSE1tZ1RvRjR5akRsL05BY2lKbXdOU2dTSlhGdkhrUXpHMm9tK0MvSERNVSttSXVDYUhNSGg0ak9vekMramtKUWJ0L21TZnppNGtMcUVQd1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjU0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CjhMWTliR2NVSXBQQTU5Sy9KY083djRIdjUyYWdZbzFvOU9sWXA1UW9wWlF5ck4vUjBIZXBCM2pYcDVCWnYrVWRGK21rY0xZZG5iTlh1dmpCUzhxRER3PT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajdkYVhXVmdOUm5scTlDT1FxSDdRc2tZb1FVUTVaNWluUVBmMlJQVyt0czFlalVtTTFOWkMybFJuYUFXaHE0MVZVL1VoTmhwTFJpakp0dVVSNS9vUmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNDkwCWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuOC1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CkRPazFBZERKYThyOFBIZjc2eVVRNlZpVUlRMVhKdkw5bWtLY2Y4NWI0OTBRd2RvTzdHbEhTL0QvSVJXclU5Z1c4cUZQM0xndlZMSlB4Y2ZIVEVEZkJ3PT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.8-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNMMW1OSE1tZ1RvRjR5akRsL05BY2lKbXdOU2dTSlhGdkhrUXpHMm9tK0MvSERNVSttSXVDYUhNSGg0ak9vekMramtKUWJ0L21TZnppNGtMcUVQd1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjU0CWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CjhMWTliR2NVSXBQQTU5Sy9KY083djRIdjUyYWdZbzFvOU9sWXA1UW9wWlF5ck4vUjBIZXBCM2pYcDVCWnYrVWRGK21rY0xZZG5iTlh1dmpCUzhxRER3PT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajdkYVhXVmdOUm5scTlDT1FxSDdRc2tZb1FVUTVaNWluUVBmMlJQVyt0czFlalVtTTFOWkMybFJuYUFXaHE0MVZVL1VoTmhwTFJpakp0dVVSNS9vUmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNDkwCWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuOC1NYWMtYWN0dWFsaXphY2lvbi5hcHAudGFyLmd6CkRPazFBZERKYThyOFBIZjc2eVVRNlZpVUlRMVhKdkw5bWtLY2Y4NWI0OTBRd2RvTzdHbEhTL0QvSVJXclU5Z1c4cUZQM0xndlZMSlB4Y2ZIVEVEZkJ3PT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.8-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9NQW9OZktSS2VKZExsdmVlMGlSYzhXR3RqeUppNTdibWs4VEoxZ0o1UTFGTVNvNUpKNnZkckdURW5oSkFWYzhwSWphRlJhSTkybnc3MHFPMS9tZmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwMjUzCWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuNy1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCkJqQk5SNmlGeDRrS2hHcjZyRGVnaUovdjRXMTBCbEFINGJvMi9neUcxZHhKYzRiaTB2V28ycjNaM2FEZTd4WEVTS05KcjJ4RUQxTkI1RWp6YnBrWkRRPT0K",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.7-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9HZWhNTlRlbW52U1B2Y3JxdTdnelNGdzM5aUNQNHdFUC90M3kxWGtnWmU3ajNObnNHVEtHaVVGelU4d0I0Q212QVhvOU9aaWhiV1B0Y01XNzErSVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNDkwCWZpbGU6U2FhU29waHktR2VzdGlvbi0xLjAuOC1XaW5kb3dzLWFjdHVhbGl6YWNpb24uZXhlCk9TRzdHeHdhcVoyVTZGUitNQm1oak9hU2tSQ0owUmx2aDEvYnBWNVFuQTcyai9OUCsxSzFVcmNPRXJRc00wd0Z4cGNFc3ZSbmY1S0QvTmttak9WcUFnPT0K",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Gestion-1.0.8-Windows-actualizacion.exe"
     }
   }
 }
