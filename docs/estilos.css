@@ -44,7 +44,9 @@ footer{border-top:1px solid var(--b);padding:26px 0;color:var(--tn);font-size:13
 @keyframes flota{50%{transform:translateY(-8px)}}
 .escena{position:relative}
 .sector-sel{padding:46px 0 10px;text-align:center}.sector-sel h2{font-size:30px;margin:0 0 6px}.sector-sel p{color:var(--s);margin:0 0 22px}
-.mosaico{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.mosaico .tesela{width:172px}
+.mosaico{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.mosaico .tesela{width:172px}.mosaico.destacados .tesela{width:220px;min-height:150px}.tesela.top{outline:3px solid rgba(255,255,255,.55);outline-offset:-3px}
+.buscador{max-width:520px;margin:28px auto 8px;text-align:center}.buscador input{width:100%;font:inherit;font-size:16px;padding:14px 18px;border-radius:14px;border:1px solid #cbd5e1;box-shadow:0 8px 24px -16px #0f172a}.buscador p{margin:10px 0 0;font-size:14px;color:#475569}
+.sector-sel [hidden]{display:none!important}
 .tesela{--c1:#2563eb;--c2:#7c3aed;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px;border-radius:18px;text-decoration:none;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2));box-shadow:0 12px 30px -16px var(--c1);transition:transform .15s,box-shadow .15s;min-height:128px;position:relative;overflow:hidden}
 .tesela:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 20px 40px -16px var(--c1)}
 .tesela .ico{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.22)}.tesela b{font-size:15px}.tesela small{opacity:.9;font-weight:600}
