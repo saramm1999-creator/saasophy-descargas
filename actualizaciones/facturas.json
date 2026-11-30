@@ -1,19 +1,19 @@
 {
-  "version": "1.0.8",
-  "notes": "Si la prueba gratis ya se usó en este ordenador, el texto ya no la ofrece",
-  "pub_date": "2026-11-29T16:57:29Z",
+  "version": "1.0.9",
+  "notes": "Prueba con una factura de ejemplo y aviso antes de que acabe la prueba",
+  "pub_date": "2026-11-30T01:37:25Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJDU2V4a3BjRk5XYmUxNGVQZDlUWE1DSHYzSjhUb2hsRDQyUEJ0czVsTUJwcmJjYVQ3T1VYUlVlbVltZ3NQb3gwdkREVUxOOFV2dTk2bG1CMzVsRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDQ1CWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjgtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpVcXdUVWhrUnFzdmZ1dGh1QTZmY2FlZWwyWjBoc0d1OGh1cWV0dmxYaVBnSzRyMUJoSlNLZGNPU0hSRGt2d1Jyak5zVUR2RUZybjh2ZkdHTXZYSTNEZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.8-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajN4QzE4bGI1bFZDeUNBSUtLbEcxNDB0bGFkcUJCNE9qK1ZuYVN2VkR5WGhiVnVaWHFTdEJFejBSMHVwVXNmWkNEM01Lb2FDM25hMjVYalI4TzdqV1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyNjQxCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjktTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negoxZS9kblUzNjhORXZqeUpteW5vTC9VRDhpNGUxT2MwYVdBMXIyN0lKYWhJeXo1bnI4MW1JN05HVjRQREVPZWFHM24rTkZqNzdJV2xzeXpPZS9hQStCZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.9-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJDU2V4a3BjRk5XYmUxNGVQZDlUWE1DSHYzSjhUb2hsRDQyUEJ0czVsTUJwcmJjYVQ3T1VYUlVlbVltZ3NQb3gwdkREVUxOOFV2dTk2bG1CMzVsRkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDQ1CWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjgtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpVcXdUVWhrUnFzdmZ1dGh1QTZmY2FlZWwyWjBoc0d1OGh1cWV0dmxYaVBnSzRyMUJoSlNLZGNPU0hSRGt2d1Jyak5zVUR2RUZybjh2ZkdHTXZYSTNEZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.8-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajN4QzE4bGI1bFZDeUNBSUtLbEcxNDB0bGFkcUJCNE9qK1ZuYVN2VkR5WGhiVnVaWHFTdEJFejBSMHVwVXNmWkNEM01Lb2FDM25hMjVYalI4TzdqV1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyNjQxCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjktTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negoxZS9kblUzNjhORXZqeUpteW5vTC9VRDhpNGUxT2MwYVdBMXIyN0lKYWhJeXo1bnI4MW1JN05HVjRQREVPZWFHM24rTkZqNzdJV2xzeXpPZS9hQStCZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.9-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai91WlRsUU9ZcmN6ZmoreVl1djJOSmNlKzY3L010c0dVWnlHc1ltMEtob2p1WjBGcmtZZ3gzaEJaZHBwamJ0SEQ2QkEzRXFQaDA1aTNGa1drczhMNHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTcxNDQ1CWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjgtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpGQWlVTEwySERzK0ZFVDBjY2V6eGwxNmVpNmllNXV2T2V5cER1dTRQTkl4emg5eUlORzY0c3ZUZ1ZieHRHTithUGs2eWl1L3NtS0l3Y2FTSE04NmpBZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.8-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanpISFFESVFTajhWTTl0WGMwZXRuaERkYTF3NU9VNHdwWVA3R3lOU1RJRUV0WVRnM1BNcDBMTm5xOUE5TVY1cFdsWStwaGkzeEpvczZzWG8yOHhpWlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyNjQxCWZpbGU6U2FhU29waHktRmFjdHVyYXMtMS4wLjktV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQp2TWZpWlZaVklTQ1BwQ3FLdEZMNVRCSktUa2NKdk1PRmxUbnJ6a0dwVC94eDJ4dUZhYWJGcThDM2tHcjJ3bEFBWFovcGgzWWt0T3dpdjhKN0lUUnhDQT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Facturas-1.0.9-Windows-actualizacion.exe"
     }
   }
 }
