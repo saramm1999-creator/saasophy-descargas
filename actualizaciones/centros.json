@@ -1,19 +1,19 @@
 {
-  "version": "1.0.13",
-  "notes": "Mensajes automáticos: cumpleaños, recuperar clientes, reseñas en Google, huecos libres para la lista de espera y avisos de cobro",
-  "pub_date": "2026-11-29T22:17:09Z",
+  "version": "1.0.14",
+  "notes": "Datos de ejemplo en la prueba gratis, importar clientes desde Excel, copias de seguridad automáticas sin configurar nada y aviso antes de que acabe la prueba",
+  "pub_date": "2026-11-30T01:22:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanlsaDh5aUlDc3VtTU1zcDZkS1JET0swZmw2bnZDUGdyV1FpVTlwS2FXK2ovZWUvcGtzRjdvUWlDc09idWN4OEp2ZTY3V0dDdjlhK25Ud2tzTncweWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjI1CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTMtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpBZERLNWF0RmdTdUpxbDFtTjVSZG91ZUN6RUoxbG9qbEpBakQxbU9iT3pKeGthOFhQblNNTnFReGo0eGV6WmNuMlNBSTFVMzh6bEx0ZXpnNU5UNXVBQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.13-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajQwRTZsSlV0WUJnSG1qbnhORi9Ma0luZUxKWG55TTNQUVFLRlZ5VWRVc2hscEY5TmlTZlZUTHlraHBvc1RzeWFJUXcwckIrTEFzZzlNNkUrOEFhRHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzIxCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTQtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negprRXpqc3NSbkV1ZDlSeHJpOWFQRTBOSDQ2N3E5andvWmxSZTBHeHVWcm5BWC85WDhLLzkvS090bnZ5Q2t3cDBSeFNlbTdiaXdmbkZEcVhCc0pjdnVEUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.14-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanlsaDh5aUlDc3VtTU1zcDZkS1JET0swZmw2bnZDUGdyV1FpVTlwS2FXK2ovZWUvcGtzRjdvUWlDc09idWN4OEp2ZTY3V0dDdjlhK25Ud2tzTncweWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjI1CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTMtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpBZERLNWF0RmdTdUpxbDFtTjVSZG91ZUN6RUoxbG9qbEpBakQxbU9iT3pKeGthOFhQblNNTnFReGo0eGV6WmNuMlNBSTFVMzh6bEx0ZXpnNU5UNXVBQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.13-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajQwRTZsSlV0WUJnSG1qbnhORi9Ma0luZUxKWG55TTNQUVFLRlZ5VWRVc2hscEY5TmlTZlZUTHlraHBvc1RzeWFJUXcwckIrTEFzZzlNNkUrOEFhRHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzIxCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTQtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negprRXpqc3NSbkV1ZDlSeHJpOWFQRTBOSDQ2N3E5andvWmxSZTBHeHVWcm5BWC85WDhLLzkvS090bnZ5Q2t3cDBSeFNlbTdiaXdmbkZEcVhCc0pjdnVEUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.14-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai9YL2pzbGJtdWVSY3h2UW9uek9Ec3c4UmZkR0U0cGNwTFM1UEYyL2hyeXg4d2Q1NDNVN1d0U0RaMlV6Q3Z6UzQxYUQvS2V5NnlwTGdLamI3VTVtbHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTkwNjI1CWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTMtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQo0SlVZWGJKKytvR2IvSkFTcms1WjEvZUs3amxJUVFtU3FCdzd1dHFhZWNyQUg5cDU5cnhlWjFvZEtNWk5JSFpYOGd5QzhhWGpsblJidjV3RFdVeCtEQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.13-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajY4WVdIZDdPOW04ZUk2N2pUMVFXUHVEOWZ5OXdxek5xRjBNc3JlYk9zNG1DWitQSnZEM2VibE9oYURqR2U4WGRaUTVYMFF4NUxmcm5Vb3hXMlVuOXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzIwCWZpbGU6U2FhU29waHktQ2VudHJvcy0xLjAuMTQtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpDWkhkS3BTeXFWd1p5Z2FBelNVRFl2cmVIbUtEeitTcUhoQllqZHl0K2FIU3d2MWZZWlZ5am8zaHlyZjNhc1VoZThKYUY5cmtmeWRkSXJKVkJyUlZEUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Centros-1.0.14-Windows-actualizacion.exe"
     }
   }
 }
