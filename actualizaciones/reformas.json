@@ -1,19 +1,19 @@
 {
-  "version": "1.0.6",
-  "notes": "Presupuesto con IA, avisos de cobro automáticos y partes desde la obra con el móvil",
-  "pub_date": "2026-11-29T22:04:21Z",
+  "version": "1.0.7",
+  "notes": "Facturas de proveedores por email registradas solas, datos de ejemplo e importar clientes desde Excel",
+  "pub_date": "2026-11-30T01:22:51Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajBkNEdzOHpoMEQ5cE5UK294ek1LeU1HRHNxUnpUcnNVUTZoRlhPMzEvRWNXVUs5RnNqdzgvamJiU0ZjamJLcXBpa0xSVmJTMUdBb285dlNUMCtTdVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5ODU2CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjYtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpObWpqbXJlbnZ0SEhPRkpMMkdaVTk1eEIxeVdpQ0FEcm5UUnc3YWhvUXN0QWVNVXkxTEU0MUlDaVVXTG1VRSs5d2ZvVGJJVXBvekFFaTNmZVRTTmVBZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.6-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJ0L1hlUkdna0Fvbk9MbStxdHk2RmtLdk1TeERWWHRWL25JenJQU21lL0dOVFRPOXpjelBadkFPSURSQ2tXdWdGd0UwV0xGZ0RyM1REbDVqMWRrcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzY3CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjctTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negozZDZIU0MxdHF2RllaRTU3TGJUTEl0VDczVnJXY1JuM2NGb1AvTzVIazdHSVlzenN4SXRUVVNMSmszY3pyMmNKSWJvUkN5Um1wY2VOeEZOcW54MkNCZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.7-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajBkNEdzOHpoMEQ5cE5UK294ek1LeU1HRHNxUnpUcnNVUTZoRlhPMzEvRWNXVUs5RnNqdzgvamJiU0ZjamJLcXBpa0xSVmJTMUdBb285dlNUMCtTdVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5ODU2CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjYtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpObWpqbXJlbnZ0SEhPRkpMMkdaVTk1eEIxeVdpQ0FEcm5UUnc3YWhvUXN0QWVNVXkxTEU0MUlDaVVXTG1VRSs5d2ZvVGJJVXBvekFFaTNmZVRTTmVBZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.6-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJ0L1hlUkdna0Fvbk9MbStxdHk2RmtLdk1TeERWWHRWL25JenJQU21lL0dOVFRPOXpjelBadkFPSURSQ2tXdWdGd0UwV0xGZ0RyM1REbDVqMWRrcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzY3CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjctTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negozZDZIU0MxdHF2RllaRTU3TGJUTEl0VDczVnJXY1JuM2NGb1AvTzVIazdHSVlzenN4SXRUVVNMSmszY3pyMmNKSWJvUkN5Um1wY2VOeEZOcW54MkNCZz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.7-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajVhRjZIdEZKOUQ0MkV6N3d5SFlIQTNWT1QyWFdRMmxEUWRXTC8yRnoyM0FENlRzVWFmQ0hjZml3NzJpZU5yVlpneStscnk5SXhMS1FoNVJQamxjZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5ODU2CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjYtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpSYXpzaEl1aUcydEc4M0hGb2RKN1BVMGdMcGpqeVVJMUJtWHJLS2pYNWplWGZLL05ETlVUbVBsa2NsZ2crdWRneGlzK1JQbnZhbDUyYlVpeDZCSjRDUT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.6-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOanpWZGF5Qy8vWUNqTkYvMUFhK0xsRTFGR1FQcjMwZ3Y0Ny9zNnZ6U3hDNDlhbk5VOWFnb0NLQURwYU85N0lqa3VDN0NlK3hhcVRPMTJMYlBpdTFRbHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAxNzY2CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjctV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpDbWVDREM4Ull6dVNRMmFoT3lpTWFCN2NXOGlGeHVieDdmNlF4QWJoYlVrb1Zsa0Uza2hmdW01Smp2aWs3RkZNUFFzQkkybHl6OE9xbndRN2VhMmRDUT09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.7-Windows-actualizacion.exe"
     }
   }
 }
