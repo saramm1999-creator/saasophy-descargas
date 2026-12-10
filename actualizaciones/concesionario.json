@@ -1,19 +1,19 @@
 {
-  "version": "1.0.20",
-  "notes": "Pujauto mira cada hora lo máximo de cada plataforma, empezando por los coches nuevos, y te dice cuántos coches nuevos ha visto hoy en cada una. Todo automático.",
-  "pub_date": "2026-12-09T19:08:31Z",
+  "version": "1.0.21",
+  "notes": "Pujauto trabaja siempre: se abre solo al encender el ordenador, sigue buscando coches aunque cierres la ventana (icono de Pujauto arriba en la barra de menús, o junto al reloj en Windows) y a partir de ahora las versiones nuevas se instalan solas.",
+  "pub_date": "2026-12-10T13:18:23Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajB5L3FoeEpGa25JN3FiK2txa0VvMjduZlI5Uk80S0FKQlU5clB5ci92d0c5eFp5Qkg0MTIrdEdvR3pGQy9TM29nRk82WkFNSURpTjluTWRYU0tIeHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQzMjk3CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjAtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpMY0lMdEltTjJEa2lrZzIrblBOSEE1VGwzL0VZUk5wY3pIajJ2R2pCM245cDhTbkM3djhsNmFwdjhPZzhISDIrcldUeWNra0Y0alFnL0kwWExQK0JBZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.20-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOaitac21nblhuY3pOZkFpazdFQkREOWFVUmlUQnhCQXRRVXdTd0RRTElJRUkvc2RzUFBSU3Z0aWlGdlZkK1FkYmhYalZWaXRodHRwMzR4YkdzTnptcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4Njg5CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjEtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpXUmFKSzhlMmptNjJtMEw0NW5jWDBPc3pROG5UTGVLOXRrSDFGT3ZMZTBWek5hYUpzUTAzek5kS2wwNnF4a1FsVGtXdU82U0JDQW9PSmJPMmRmWDZDdz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.21-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajB5L3FoeEpGa25JN3FiK2txa0VvMjduZlI5Uk80S0FKQlU5clB5ci92d0c5eFp5Qkg0MTIrdEdvR3pGQy9TM29nRk82WkFNSURpTjluTWRYU0tIeHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQzMjk3CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjAtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpMY0lMdEltTjJEa2lrZzIrblBOSEE1VGwzL0VZUk5wY3pIajJ2R2pCM245cDhTbkM3djhsNmFwdjhPZzhISDIrcldUeWNra0Y0alFnL0kwWExQK0JBZz09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.20-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOaitac21nblhuY3pOZkFpazdFQkREOWFVUmlUQnhCQXRRVXdTd0RRTElJRUkvc2RzUFBSU3Z0aWlGdlZkK1FkYmhYalZWaXRodHRwMzR4YkdzTnptcmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4Njg5CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjEtTWFjLWFjdHVhbGl6YWNpb24uYXBwLnRhci5negpXUmFKSzhlMmptNjJtMEw0NW5jWDBPc3pROG5UTGVLOXRrSDFGT3ZMZTBWek5hYUpzUTAzek5kS2wwNnF4a1FsVGtXdU82U0JDQW9PSmJPMmRmWDZDdz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.21-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOai92N2JReXBCcUFwSlhsVHlvWUVIcDByQUo5ZVYvbWxlNkcrZWZvcFBYcmVvWUk1akNpSDJ3S2xKWnZmakVKSmUra2lLYk9UbWl6dVFpQkwyQXRqRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQzMjk2CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjAtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpQY3pWSkpFeWxjMVlkK2hMNit5N0V0ZWxqQjAzNDlZN2ljaFFrQmRaRllnNzVyZEhUVE53bitjNjQ4QkRvTzRjZUJSQjVFNWhFUVZ2SS9jNEZ4VmZBQT09Cg==",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.20-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajJMQURrYWIwcVFOVUR1YXhGeFBwaW93d1MwaStzbERxZEZjbkI3ZTBKTVJWZXdBU1d3TDgrMTlrLzNRdUVwSGNOOUVMUFFadXI1K3FhYitLYS9lalFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4Njg5CWZpbGU6U2FhU29waHktQ29uY2VzaW9uYXJpby0xLjAuMjEtV2luZG93cy1hY3R1YWxpemFjaW9uLmV4ZQpqWll3NDNKT3FhOVJacjVyYU5EWUJpRjJUak9FRitzNnJ6bFR0WXRJalg3emdmcTk3NXYzU2hkQWZOWlBkclUrSHBESmhrSmdZeHRBZ2hsUVBxRmpBdz09Cg==",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Concesionario-1.0.21-Windows-actualizacion.exe"
     }
   }
 }
