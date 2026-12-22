@@ -1,19 +1,19 @@
 {
-  "version": "1.0.11",
-  "notes": "El móvil se puede usar sin descargar ninguna app: se escanea el código con la cámara y se añade a la pantalla de inicio con el icono de SaaSophy Reformas",
-  "pub_date": "2026-12-22T10:31:41Z",
+  "version": "1.0.12",
+  "notes": "Fichaje: cada operario ficha desde su móvil; la oficina solo apunta olvidos con motivo y recibe aviso cuando alguien no fichó la salida",
+  "pub_date": "2026-12-22T12:11:38Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOang4Y1NJYm5lcWx6UVl0RXM0TTFYYXVGZkxZZGlxSmt3TWIzditZUWxHaE5OU2tMUzJQTndPSXZJT0Q1a1d6aFdXQnZPTVJVemFxQ2VpUmxkaFRhaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1NDk1CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjExLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKc1JxaU9LMzE2OFhwSy92M0tLY09rZDVIUVU1T1RSdmhpNTZENFkyd2p1b05WNXgzaXhCQm00MG90U28xMTNsL3k1dlVVSlZyWTFmWnU1eDB6a1o1Qnc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.11-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhJU3dLeDNHUkNRSnY5djB4eUVjNzlEaVVPenRuNGtpaFUxcmZCWkZhZmlEMjN2cFhZY2lyRTdnRVVadVN3VGtRM2lFYStXQUtKZVkvT1ZrQkFweFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQxNDkzCWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjEyLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKeDdZWHNDRGpyTE5iMEZMK0hPcVVBSDl1UEV4MEtaRkFaK3I4cDk5bStTOVdLRVhkaG5MdFA3MGkyNlB5TTNVdVAzNUpKZE9rcWFodzN5Y3UwdlFsQWc9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.12-Mac-actualizacion.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOang4Y1NJYm5lcWx6UVl0RXM0TTFYYXVGZkxZZGlxSmt3TWIzditZUWxHaE5OU2tMUzJQTndPSXZJT0Q1a1d6aFdXQnZPTVJVemFxQ2VpUmxkaFRhaFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1NDk1CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjExLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKc1JxaU9LMzE2OFhwSy92M0tLY09rZDVIUVU1T1RSdmhpNTZENFkyd2p1b05WNXgzaXhCQm00MG90U28xMTNsL3k1dlVVSlZyWTFmWnU1eDB6a1o1Qnc9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.11-Mac-actualizacion.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajhJU3dLeDNHUkNRSnY5djB4eUVjNzlEaVVPenRuNGtpaFUxcmZCWkZhZmlEMjN2cFhZY2lyRTdnRVVadVN3VGtRM2lFYStXQUtKZVkvT1ZrQkFweFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQxNDkzCWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjEyLU1hYy1hY3R1YWxpemFjaW9uLmFwcC50YXIuZ3oKeDdZWHNDRGpyTE5iMEZMK0hPcVVBSDl1UEV4MEtaRkFaK3I4cDk5bStTOVdLRVhkaG5MdFA3MGkyNlB5TTNVdVAzNUpKZE9rcWFodzN5Y3UwdlFsQWc9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.12-Mac-actualizacion.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajNaTW1NMmsyaGVNYklpSVZVYlRxZS9TT1RicG9lM0RFSGlOcDQ5RUJhYXdjNzdJS0ZSc1hsLzZKRVF4UnhWU005S2xtNW5PZTUvbzV4bXJQck1uM1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM1NDk1CWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjExLVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKUUpaTHJ0M3ZGRUh0SUxveTdoeitQRG1GRFR1Z05mOFhwbXlpMU1jVmFGKzZYNDBTUUR4TGRuQk1PODUweDZwcVl6UlRNUDBlN29EWUJSS25POERQQUE9PQo=",
-      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.11-Windows-actualizacion.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdCtPeHRsZkZOajQ1dHpZYU9HcUV3OUxwYWFXbEhSRHE5a1NUU1FadWpaUkJJTkJRUkNCeHNKQUpuVitNOGdqc0trNjBPalk3aVhGcVk2aXlIWGtDMWFTYlNqK2xpcndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTQxNDkzCWZpbGU6U2FhU29waHktUmVmb3JtYXMtMS4wLjEyLVdpbmRvd3MtYWN0dWFsaXphY2lvbi5leGUKcmNQa1FNUWM1SGFXd0pLQTZ2bDg4NmU3SmRaaTdqL1hNc3IxdUJoeTZGbnluY0M3Tndjd3E4ekVGQ2lNeC9lTDVVM1ZVaTRrRVJYTUZFVXV3NktrRGc9PQo=",
+      "url": "https://github.com/saramm1999-creator/saasophy-descargas/releases/download/v1.0.1/SaaSophy-Reformas-1.0.12-Windows-actualizacion.exe"
     }
   }
 }
